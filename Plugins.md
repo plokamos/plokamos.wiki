@@ -1,0 +1,1 @@
+A Plugin’s role is to provide a user interface for editing specific types of annotations. To that effect, Plugins bundle a View, a Validator and a Reporter, all of which can be configured during Plugin instantiation.
