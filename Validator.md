@@ -1,0 +1,1 @@
+The purpose of a validator is to verify that user input conforms to a pre-defined set of rules, e.g. certain resources in a triple must belong to specific namespaces or fields can be mandatory or optional. The Validator is configured by the Plugin with a higher-order function and a map that contains the rules, and called by its View’s event handlers to validate field entries.
